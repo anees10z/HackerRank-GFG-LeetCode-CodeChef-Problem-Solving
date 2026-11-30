@@ -52,9 +52,9 @@ The only non-negative integer whose digits sum to 0 is 0.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 80 ms (beats 17.42%)  
-**Memory:** 42 MB (beats 61.27%)  
-**Submitted:** 2026-11-30T04:02:48.561Z  
+**Runtime:** 78 ms (beats 17.42%)  
+**Memory:** 42.2 MB (beats 34.63%)  
+**Submitted:** 2026-11-30T04:03:27.522Z  
 
 ```java
 class Solution {
