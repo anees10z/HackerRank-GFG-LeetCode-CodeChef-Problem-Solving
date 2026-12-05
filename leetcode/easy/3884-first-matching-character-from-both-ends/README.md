@@ -61,8 +61,8 @@ Therefore, no valid index exists, so the answer is -1.
 
 **Language:** Java  
 **Runtime:** 1 ms (beats 82.46%)  
-**Memory:** 43 MB (beats 47.62%)  
-**Submitted:** 2026-12-05T07:45:56.913Z  
+**Memory:** 42.9 MB (beats 61.15%)  
+**Submitted:** 2026-12-05T07:46:18.294Z  
 
 ```java
 class Solution {
