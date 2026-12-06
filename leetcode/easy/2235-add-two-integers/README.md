@@ -38,8 +38,8 @@ Explanation: num1 + num2 = -6, so -6 is returned.
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 41.7 MB (beats 61.24%)  
-**Submitted:** 2026-12-06T05:24:39.961Z  
+**Memory:** 41.6 MB (beats 76.88%)  
+**Submitted:** 2026-12-06T05:24:59.026Z  
 
 ```java
 class Solution {
