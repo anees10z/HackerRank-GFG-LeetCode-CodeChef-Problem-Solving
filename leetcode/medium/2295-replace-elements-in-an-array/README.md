@@ -59,9 +59,9 @@ We return the array [2,1].
 ## Solution
 
 **Language:** Java  
-**Runtime:** 39 ms (beats 78.64%)  
-**Memory:** 147.9 MB (beats 5.34%)  
-**Submitted:** 2026-12-10T03:54:54.611Z  
+**Runtime:** 40 ms (beats 70.87%)  
+**Memory:** 147.8 MB (beats 5.34%)  
+**Submitted:** 2026-12-10T03:58:13.032Z  
 
 ```java
 class Solution {
