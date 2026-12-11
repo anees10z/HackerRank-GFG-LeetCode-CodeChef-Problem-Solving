@@ -50,8 +50,8 @@ Output: true
 
 **Language:** Java  
 **Runtime:** 3 ms (beats 14.33%)  
-**Memory:** 46.7 MB (beats 83.64%)  
-**Submitted:** 2026-12-11T04:21:33.193Z  
+**Memory:** 47 MB (beats 55.30%)  
+**Submitted:** 2026-12-11T04:21:55.929Z  
 
 ```java
 class Solution {
