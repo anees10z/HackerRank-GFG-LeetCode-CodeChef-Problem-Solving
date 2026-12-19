@@ -17,6 +17,6 @@ class Solution {
                 break;
             }
         }
-        return (len==sLen)? true:false;
+        return (len == sLen) ? true : false;
     }
 }
