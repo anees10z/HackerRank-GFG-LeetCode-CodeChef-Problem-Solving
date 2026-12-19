@@ -45,9 +45,9 @@ It is impossible to make s using a prefix of arr.
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 42 MB  
-**Submitted:** 2026-12-19T05:26:49.082Z  
+**Runtime:** 1 ms (beats 99.27%)  
+**Memory:** 43.3 MB (beats 59.41%)  
+**Submitted:** 2026-12-19T05:26:56.659Z  
 
 ```java
 class Solution {
@@ -69,7 +69,7 @@ class Solution {
                 break;
             }
         }
-        return (len==sLen)? true:false;
+        return (len == sLen) ? true : false;
     }
 }
 ```
