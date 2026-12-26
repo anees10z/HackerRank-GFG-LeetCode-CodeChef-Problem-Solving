@@ -54,8 +54,8 @@ Return the list of integers denoting the light bulbs that are on in the end, **s
 
 **Language:** Java  
 **Runtime:** 5 ms (beats 47.79%)  
-**Memory:** 46.4 MB (beats 32.45%)  
-**Submitted:** 2026-12-26T11:21:45.062Z  
+**Memory:** 46.2 MB (beats 75.22%)  
+**Submitted:** 2026-12-26T11:24:17.245Z  
 
 ```java
 class Solution {
