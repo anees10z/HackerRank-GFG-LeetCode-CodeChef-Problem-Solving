@@ -53,9 +53,9 @@ Return the list of integers denoting the light bulbs that are on in the end, **s
 ## Solution
 
 **Language:** Java  
-**Runtime:** 3 ms (beats 98.23%)  
-**Memory:** 46.2 MB (beats 53.10%)  
-**Submitted:** 2026-12-26T11:28:02.709Z  
+**Runtime:** 2 ms (beats 100.00%)  
+**Memory:** 46.1 MB (beats 75.22%)  
+**Submitted:** 2026-12-26T11:28:43.723Z  
 
 ```java
 class Solution {
@@ -81,6 +81,8 @@ class Solution {
         return res;
     }
 }
+
+// BruteForce - using Map
 // class Solution {
 //     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
 //         Map<Integer, Integer> map = new HashMap<>();
