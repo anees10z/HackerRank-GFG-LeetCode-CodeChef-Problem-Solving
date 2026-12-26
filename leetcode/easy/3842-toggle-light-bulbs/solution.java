@@ -21,6 +21,8 @@ class Solution {
         return res;
     }
 }
+
+// BruteForce - using Map
 // class Solution {
 //     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
 //         Map<Integer, Integer> map = new HashMap<>();
