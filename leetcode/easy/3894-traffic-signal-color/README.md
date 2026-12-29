@@ -48,8 +48,8 @@ Since `timer = 5`, it does not satisfy any of the given conditions, the answer i
 
 **Language:** Java  
 **Runtime:** 1 ms (beats 100.00%)  
-**Memory:** 43.2 MB (beats 14.61%)  
-**Submitted:** 2026-12-27T05:00:02.508Z  
+**Memory:** 43.1 MB (beats 17.89%)  
+**Submitted:** 2026-12-29T07:38:18.420Z  
 
 ```java
 class Solution {
