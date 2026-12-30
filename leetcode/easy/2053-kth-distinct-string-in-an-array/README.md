@@ -58,30 +58,48 @@ The only distinct string is "b". Since there are fewer than 3 distinct strings, 
 ## Solution
 
 **Language:** Java  
-**Runtime:** 7 ms (beats 77.02%)  
-**Memory:** 46 MB (beats 5.63%)  
-**Submitted:** 2026-12-30T00:36:15.299Z  
+**Runtime:** 6 ms (beats 97.72%)  
+**Memory:** 45.6 MB (beats 57.08%)  
+**Submitted:** 2026-12-30T00:41:22.623Z  
 
 ```java
 class Solution {
     public String kthDistinct(String[] arr, int k) {
-        Map<String, Integer> map = new HashMap<>();
-        int len = arr.length;
+        Map<String, Integer> counts = new HashMap<>();
 
-        for (int i = 0; i < len; i++) {
-            map.put(arr[i], map.getOrDefault(arr[i], 0) + 1);
+        for (String s : arr) {
+            counts.put(s, counts.getOrDefault(s, 0) + 1);
         }
 
-        for (int i = 0; i < len; i++) {
-            if (k > 0 && map.get(arr[i]) == 1) {
-                k--;
+        for (String s : arr) {
+            if (counts.get(s) == 1 && --k == 0) {
+                return s;
             }
-            if (k == 0)
-                return arr[i];
         }
+
         return "";
     }
 }
+
+// class Solution {
+//     public String kthDistinct(String[] arr, int k) {
+//         Map<String, Integer> map = new HashMap<>();
+//         int len = arr.length;
+
+//         for (int i = 0; i < len; i++) {
+//             map.put(arr[i], map.getOrDefault(arr[i], 0) + 1);
+//         }
+
+//         for (int i = 0; i < len; i++) {
+//             if (k > 0 && map.get(arr[i]) == 1) {
+//                 k--;
+//             }
+//             if (k == 0)
+//                 return arr[i];
+//         }
+//         return "";
+//     }
+// }
 
 ```
 
