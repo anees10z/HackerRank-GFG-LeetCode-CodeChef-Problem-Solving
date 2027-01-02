@@ -44,9 +44,9 @@ Output: 1
 ## Solution
 
 **Language:** Java  
-**Runtime:** 14 ms (beats 64.54%)  
-**Memory:** 41.6 MB (beats 34.42%)  
-**Submitted:** 2027-01-02T05:39:07.286Z  
+**Runtime:** 13 ms (beats 99.88%)  
+**Memory:** 41.8 MB (beats 18.50%)  
+**Submitted:** 2027-01-02T05:39:20.768Z  
 
 ```java
 /* The isBadVersion API is defined in the parent class VersionControl.
@@ -70,8 +70,6 @@ public class Solution extends VersionControl {
 
         return left;
     }
-        
-
 }
 ```
 
